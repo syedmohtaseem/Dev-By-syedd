@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Syed Mohtaseem | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="galaxy.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== GALAXY CANVAS (fixed, full-page) ===== -->
+  <canvas id="galaxyCanvas" aria-hidden="true"></canvas>
+
+  <!-- ===== PLANETS ===== -->
+  <div class="planet planet-earth"  aria-hidden="true"></div>
+  <div class="planet planet-mars"   aria-hidden="true"></div>
+  <div class="planet planet-saturn" aria-hidden="true"></div>
+  <div class="galaxy-spiral"        aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="accent">Syed Mohtaseem.</span>
+        </h1>
+        <div class="hero-subtitle">
+          <span class="typed-static">Aspiring </span>
+          <span class="typed-wrapper">
+            <span class="typed-text" id="typedText"></span>
+            <span class="typed-cursor">|</span>
+          </span>
+        </div>
+        <p class="hero-description">
+          I am a passionate Computer Science Engineering student interested in programming, software development and building solutions through technology.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Explore My Work
+          </a>
+          <a href="asstes/Syed_Mohtaseem_Resume.pdf" target="_blank" class="btn btn-secondary">
+            <i class="fas fa-eye"></i> View Resume
+          </a>
+          <a href="asstes/Syed_Mohtaseem_Resume.pdf" download="Syed_Mohtaseem_Resume.pdf" class="btn btn-outline">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/syedmohtaseem" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/syed-mohtaseem-6511423ba" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:syedmohtaseemmohtaseem@gmail.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-wrapper">
+          <div class="profile-ring"></div>
+          <div class="profile-ring ring-2"></div>
+          <canvas id="orbitCanvas" aria-hidden="true"></canvas>
+          <div class="profile-img-container">
+            <img src="asstes/syedspic.jpeg" alt="Syed Mohtaseem" />
+          </div>
+          <div class="floating-badge badge-python">
+            <i class="fab fa-python"></i> Python
+          </div>
+          <div class="floating-badge badge-java">
+            <i class="fab fa-java"></i> Java
+          </div>
+          <div class="floating-badge badge-c">
+            <span class="c-icon">C</span> Programming
+          </div>
+        </div>
+        <!-- Profile tagline -->
+        <div class="profile-tagline">
+          <span class="tagline-icon">✦</span>
+          Software Developer &amp; AI Enthusiast
+          <span class="tagline-icon">✦</span>
+        </div>
+        <!-- GitHub repo link -->
+        <a href="https://github.com/syedmohtaseem/Dev-By-syedd" target="_blank" rel="noopener noreferrer" class="profile-repo-link">
+          <span class="repo-icon"><i class="fab fa-github"></i></span>
+          <span class="repo-text">
+            <span class="repo-label">Featured Project</span>
+            <span class="repo-name">Dev-By-syedd</span>
+          </span>
+          <span class="repo-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01. About Me</span>
+        <h2 class="section-title">Who I <span class="accent">Am</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm <strong>Syed Mohtaseem</strong>, a second-year Computer Science Engineering student at <span class="accent">PESITM, India</span> — driven by a genuine curiosity for how software is built and how it can solve real-world problems.
+          </p>
+          <p>
+            My journey in tech began with the fundamentals of programming — understanding logic, structure, and syntax — and has grown into a deep interest in software development, data structures, and algorithmic thinking. I work across <span class="accent">Python, C, and Java</span>, and I'm constantly expanding my skills through coursework, practice problems, and self-directed learning.
+          </p>
+          <p>
+            I believe great software starts with clean thinking. I approach every problem methodically — breaking it down, finding patterns, and writing code that is not just functional but understandable. Right now, I'm building the foundation to become a well-rounded software developer.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <strong>PESITM</strong>
+                <span>BE Computer Science</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>India</strong>
+                <span>Based in</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-code"></i>
+              <div>
+                <strong>3 Languages</strong>
+                <span>Python, C, Java</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-calendar-alt"></i>
+              <div>
+                <strong>2nd Year</strong>
+                <span>Class of 2027</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card glass-card">
+            <div class="card-header-row">
+              <span class="card-dot red"></span>
+              <span class="card-dot yellow"></span>
+              <span class="card-dot green"></span>
+              <span class="card-filename">about.py</span>
+            </div>
+            <pre class="code-block"><code><span class="code-keyword">class</span> <span class="code-class">SyedMohtaseem</span>:
+  <span class="code-keyword">def</span> <span class="code-fn">__init__</span>(self):
+    self.name   = <span class="code-str">"Syed Mohtaseem"</span>
+    self.role   = <span class="code-str">"CSE Student"</span>
+    self.college = <span class="code-str">"PESITM"</span>
+    self.year   = <span class="code-str">"2nd Year"</span>
+    self.languages = [
+      <span class="code-str">"Python"</span>,
+      <span class="code-str">"C"</span>,
+      <span class="code-str">"Java"</span>
+    ]
+    self.interests = [
+      <span class="code-str">"Software Dev"</span>,
+      <span class="code-str">"Data Structures"</span>,
+      <span class="code-str">"Problem Solving"</span>
+    ]
+
+  <span class="code-keyword">def</span> <span class="code-fn">say_hello</span>(self):
+    <span class="code-keyword">return</span> <span class="code-str">"Let's build something!"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02. Skills</span>
+        <h2 class="section-title">Technical <span class="accent">Expertise</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card glass-card" data-skill="python">
+          <div class="skill-icon-wrap">
+            <i class="fab fa-python skill-icon"></i>
+          </div>
+          <h3>Python</h3>
+          <p>Writing clean, structured Python code with a focus on problem-solving, logic building, and understanding core language concepts.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="75"></div>
+          </div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+
+        <div class="skill-card glass-card" data-skill="c">
+          <div class="skill-icon-wrap">
+            <span class="skill-icon-text skill-icon">C</span>
+          </div>
+          <h3>C Programming</h3>
+          <p>Solid understanding of C fundamentals including pointers, memory management, and data structures like circular queues.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="70"></div>
+          </div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+
+        <div class="skill-card glass-card" data-skill="java">
+          <div class="skill-icon-wrap">
+            <i class="fab fa-java skill-icon"></i>
+          </div>
+          <h3>Java</h3>
+          <p>Object-oriented programming in Java, including user-defined packages, interfaces, and core OOP principles.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="65"></div>
+          </div>
+          <span class="skill-level">Learning</span>
+        </div>
+
+        <div class="skill-card glass-card" data-skill="dsa">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-sitemap skill-icon"></i>
+          </div>
+          <h3>Data Structures</h3>
+          <p>Studying fundamental data structures and algorithms — queues, stacks, and core DSA concepts using C and Python.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="68"></div>
+          </div>
+          <span class="skill-level">Learning</span>
+        </div>
+
+        <div class="skill-card glass-card" data-skill="os">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-microchip skill-icon"></i>
+          </div>
+          <h3>Operating Systems</h3>
+          <p>Understanding of OS concepts including the critical-section problem, mutual exclusion, progress, and bounded waiting.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="60"></div>
+          </div>
+          <span class="skill-level">Learning</span>
+        </div>
+
+        <div class="skill-card glass-card" data-skill="prob">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-brain skill-icon"></i>
+          </div>
+          <h3>Problem Solving</h3>
+          <p>Regularly practicing coding challenges and logic problems to sharpen analytical thinking and debugging skills.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="72"></div>
+          </div>
+          <span class="skill-level">Intermediate</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03. Education</span>
+        <h2 class="section-title">Academic <span class="accent">Background</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <!-- BE / Current -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3><i class="fas fa-university edu-icon"></i> Bachelor of Engineering</h3>
+                <span class="timeline-sub">Computer Science and Engineering</span>
+              </div>
+              <span class="timeline-badge">Current</span>
+            </div>
+            <div class="timeline-meta">
+              <span><i class="fas fa-map-marker-alt"></i> PESITM, India</span>
+              <span><i class="fas fa-calendar"></i> 2023 – 2027</span>
+            </div>
+            <p>Currently in my second year of BE in Computer Science, building a strong foundation in programming languages, data structures, operating systems, and software development principles.</p>
+            <div class="coursework-tags">
+              <span class="tag">Data Structures</span>
+              <span class="tag">Java OOP</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">C Programming</span>
+              <span class="tag">Python</span>
+              <span class="tag">Algorithms</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUC -->
+        <div class="timeline-item">
+          <div class="timeline-dot dot-done"></div>
+          <div class="timeline-card glass-card puc-card">
+            <div class="timeline-header">
+              <div>
+                <h3><i class="fas fa-graduation-cap edu-icon"></i> Pre-University Course (PUC)</h3>
+                <span class="timeline-sub">12th Standard — Science Stream</span>
+              </div>
+              <span class="timeline-badge badge-done">Completed</span>
+            </div>
+            <div class="timeline-meta">
+              <span><i class="fas fa-school"></i> Sweet PU College</span>
+              <span><i class="fas fa-map-marker-alt"></i> Shivamogga, Karnataka, India</span>
+              <span><i class="fas fa-calendar"></i> Completed 2023</span>
+            </div>
+            <p>Completed Pre-University education in the Science stream at Sweet PU College, Shivamogga — building the mathematical and analytical foundation required for engineering studies.</p>
+            <!-- Score highlight -->
+            <div class="puc-score-row">
+              <div class="puc-score-card">
+                <div class="puc-score-ring">
+                  <svg viewBox="0 0 100 100" class="puc-ring-svg">
+                    <circle class="ring-track" cx="50" cy="50" r="42"/>
+                    <circle class="ring-fill" cx="50" cy="50" r="42"
+                      stroke-dasharray="263.9"
+                      stroke-dashoffset="36.9"/>
+                  </svg>
+                  <div class="puc-score-inner">
+                    <span class="puc-percent">86<span>%</span></span>
+                  </div>
+                </div>
+                <span class="puc-score-label">Academic Score</span>
+              </div>
+              <div class="puc-score-details">
+                <div class="puc-detail-row">
+                  <i class="fas fa-award"></i>
+                  <div>
+                    <strong>Score Achieved</strong>
+                    <span>86% — Distinction</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-school"></i>
+                  <div>
+                    <strong>Institution</strong>
+                    <span>Sweet PU College</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <strong>Location</strong>
+                    <span>Shivamogga, Karnataka</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-check-circle"></i>
+                  <div>
+                    <strong>Status</strong>
+                    <span>Successfully Completed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSLC -->
+        <div class="timeline-item">
+          <div class="timeline-dot dot-done"></div>
+          <div class="timeline-card glass-card sslc-card">
+            <div class="timeline-header">
+              <div>
+                <h3><i class="fas fa-school edu-icon"></i> SSLC — 10th Standard</h3>
+                <span class="timeline-sub">Secondary School Leaving Certificate</span>
+              </div>
+              <span class="timeline-badge badge-done">Completed</span>
+            </div>
+            <div class="timeline-meta">
+              <span><i class="fas fa-school"></i> Amar Jyothi High School</span>
+              <span><i class="fas fa-map-marker-alt"></i> Soraba, Shivamogga, Karnataka, India</span>
+              <span><i class="fas fa-calendar"></i> Completed 2021</span>
+            </div>
+            <p>Completed 10th standard at Amar Jyothi High School, Soraba — developing core academic fundamentals in Science, Mathematics, and Languages that laid the groundwork for further education.</p>
+            <!-- Score highlight -->
+            <div class="puc-score-row">
+              <div class="puc-score-card">
+                <div class="puc-score-ring">
+                  <svg viewBox="0 0 100 100" class="puc-ring-svg">
+                    <circle class="ring-track" cx="50" cy="50" r="42"/>
+                    <circle class="ring-fill sslc-ring-fill" cx="50" cy="50" r="42"
+                      stroke-dasharray="263.9"
+                      stroke-dashoffset="28.0"/>
+                  </svg>
+                  <div class="puc-score-inner">
+                    <span class="puc-percent sslc-percent">89<span>%</span></span>
+                  </div>
+                </div>
+                <span class="puc-score-label">Academic Score</span>
+              </div>
+              <div class="puc-score-details">
+                <div class="puc-detail-row">
+                  <i class="fas fa-award"></i>
+                  <div>
+                    <strong>Score Achieved</strong>
+                    <span>89% — Distinction</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-school"></i>
+                  <div>
+                    <strong>Institution</strong>
+                    <span>Amar Jyothi High School</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <strong>Location</strong>
+                    <span>Soraba, Shivamogga, Karnataka</span>
+                  </div>
+                </div>
+                <div class="puc-detail-row">
+                  <i class="fas fa-check-circle"></i>
+                  <div>
+                    <strong>Status</strong>
+                    <span>Successfully Completed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Coursework Highlights -->
+      <div class="coursework-section">
+        <h3 class="coursework-title">Academic Coursework Highlights</h3>
+        <div class="coursework-grid">
+          <div class="course-card glass-card">
+            <i class="fas fa-layer-group"></i>
+            <h4>Data Structures</h4>
+            <p>Circular queue concepts and C programming practice</p>
+          </div>
+          <div class="course-card glass-card">
+            <i class="fab fa-java"></i>
+            <h4>Java Programming</h4>
+            <p>User-defined packages and interface design</p>
+          </div>
+          <div class="course-card glass-card">
+            <i class="fas fa-server"></i>
+            <h4>Operating Systems</h4>
+            <p>Critical-section problem, mutual exclusion, progress and bounded waiting</p>
+          </div>
+          <div class="course-card glass-card">
+            <i class="fas fa-terminal"></i>
+            <h4>Programming Foundations</h4>
+            <p>Program structure, syntax, and core concepts across C, Java and Python</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04. Projects</span>
+        <h2 class="section-title">What I've <span class="accent">Built</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Projects and practice work from my academic journey. More coming soon as I continue to grow.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fas fa-database"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/syedmohtaseem" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Circular Queue Implementation</h3>
+          <p>A complete implementation of the circular queue data structure in C, covering enqueue, dequeue, and overflow/underflow handling.</p>
+          <div class="project-tech">
+            <span>C</span>
+            <span>Data Structures</span>
+            <span>Algorithms</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fab fa-java"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/syedmohtaseem" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Java OOP Practice Module</h3>
+          <p>A collection of Java programs demonstrating user-defined packages, interfaces, and core object-oriented programming principles.</p>
+          <div class="project-tech">
+            <span>Java</span>
+            <span>OOP</span>
+            <span>Packages</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fab fa-python"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/syedmohtaseem" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Python Problem-Solving Set</h3>
+          <p>A set of Python scripts solving logic and algorithmic challenges, showcasing clean code structure, functions, and core language features.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Algorithms</span>
+            <span>Logic</span>
+          </div>
+        </div>
+
+        <!-- Placeholder / Coming Soon -->
+        <div class="project-card glass-card project-soon">
+          <div class="project-soon-inner">
+            <i class="fas fa-plus-circle"></i>
+            <h3>More Coming Soon</h3>
+            <p>Currently working on new projects. Check back or follow on GitHub for updates.</p>
+            <a href="https://github.com/syedmohtaseem" target="_blank" class="btn btn-sm">View GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME SECTION ===== -->
+  <section class="section resume-section" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05. My Resume</span>
+        <h2 class="section-title">My <span class="accent">Resume</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Explore my educational background, programming skills and technical learning journey.</p>
+      </div>
+
+      <div class="resume-wrapper">
+
+        <!-- Left — identity + actions -->
+        <div class="resume-info">
+          <div class="resume-identity glass-card">
+            <div class="resume-avatar">
+              <img src="asstes/syedspic.jpeg" alt="Syed Mohtaseem" />
+            </div>
+            <div class="resume-name-block">
+              <h3>Syed Mohtaseem</h3>
+              <span>Aspiring Software Developer</span>
+              <span class="resume-college">CSE Student · PESITM</span>
+            </div>
+            <div class="resume-divider"></div>
+            <div class="resume-meta-list">
+              <div class="resume-meta-item">
+                <i class="fas fa-envelope"></i>
+                <span>syedmohtaseemmohtaseem@gmail.com</span>
+              </div>
+              <div class="resume-meta-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 9731752740</span>
+              </div>
+              <div class="resume-meta-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>India</span>
+              </div>
+              <div class="resume-meta-item">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/syedmohtaseem" target="_blank">github.com/syedmohtaseem</a>
+              </div>
+              <div class="resume-meta-item">
+                <i class="fab fa-linkedin-in"></i>
+                <a href="https://www.linkedin.com/in/syed-mohtaseem-6511423ba" target="_blank">LinkedIn Profile</a>
+              </div>
+            </div>
+            <div class="resume-divider"></div>
+            <div class="resume-action-btns">
+              <a href="asstes/Syed_Mohtaseem_Resume.pdf" target="_blank" class="btn btn-primary resume-btn">
+                <i class="fas fa-eye"></i> View Resume
+              </a>
+              <a href="asstes/Syed_Mohtaseem_Resume.pdf" download="Syed_Mohtaseem_Resume.pdf" class="btn btn-secondary resume-btn">
+                <i class="fas fa-download"></i> Download PDF
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick stats -->
+          <div class="resume-stats">
+            <div class="resume-stat glass-card">
+              <i class="fas fa-code"></i>
+              <strong>3</strong>
+              <span>Languages</span>
+            </div>
+            <div class="resume-stat glass-card">
+              <i class="fas fa-graduation-cap"></i>
+              <strong>2nd</strong>
+              <span>Year BE</span>
+            </div>
+            <div class="resume-stat glass-card">
+              <i class="fas fa-trophy"></i>
+              <strong>89%</strong>
+              <span>SSLC</span>
+            </div>
+            <div class="resume-stat glass-card">
+              <i class="fas fa-award"></i>
+              <strong>86%</strong>
+              <span>PUC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right — PDF embed -->
+        <div class="resume-preview-wrap">
+          <div class="resume-preview-header glass-card">
+            <div class="preview-header-left">
+              <div class="pdf-icon-wrap">
+                <i class="fas fa-file-pdf"></i>
+              </div>
+              <div>
+                <strong>Syed_Mohtaseem_Resume.pdf</strong>
+                <span>Curriculum Vitae · PDF Document</span>
+              </div>
+            </div>
+            <div class="preview-header-actions">
+              <a href="asstes/Syed_Mohtaseem_Resume.pdf" target="_blank" class="preview-action-btn" title="Open in new tab">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="asstes/Syed_Mohtaseem_Resume.pdf" download="Syed_Mohtaseem_Resume.pdf" class="preview-action-btn" title="Download">
+                <i class="fas fa-download"></i>
+              </a>
+            </div>
+          </div>
+          <div class="resume-embed-container">
+            <iframe
+              src="asstes/Syed_Mohtaseem_Resume.pdf"
+              class="resume-iframe"
+              title="Syed Mohtaseem Resume"
+              loading="lazy">
+              <div class="resume-fallback">
+                <i class="fas fa-file-pdf"></i>
+                <p>Your browser cannot display the PDF inline.</p>
+                <div class="resume-fallback-btns">
+                  <a href="asstes/Syed_Mohtaseem_Resume.pdf" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-eye"></i> View PDF
+                  </a>
+                  <a href="asstes/Syed_Mohtaseem_Resume.pdf" download="Syed_Mohtaseem_Resume.pdf" class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Download PDF
+                  </a>
+                </div>
+              </div>
+            </iframe>
+          </div>
+          <div class="resume-embed-footer">
+            <span><i class="fas fa-info-circle"></i> Can't see the PDF? <a href="asstes/Syed_Mohtaseem_Resume.pdf" target="_blank">Open in a new tab</a></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06. Contact</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">I'm open to opportunities, collaborations, and conversations about technology. Feel free to reach out.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card glass-card">
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:syedmohtaseemmohtaseem@gmail.com" class="contact-value">syedmohtaseemmohtaseem@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919731752740" class="contact-value">+91 9731752740</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/syedmohtaseem" target="_blank" class="social-card glass-card">
+              <i class="fab fa-github"></i>
+              <div>
+                <strong>GitHub</strong>
+                <span>@syedmohtaseem</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/syed-mohtaseem-6511423ba" target="_blank" class="social-card glass-card">
+              <i class="fab fa-linkedin-in"></i>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>syed-mohtaseem</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form glass-card" id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Your last name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">Designed & Built by <span class="accent">Syed Mohtaseem</span></p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/syedmohtaseem" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/syed-mohtaseem-6511423ba" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:syedmohtaseemmohtaseem@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Syed Mohtaseem. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="galaxy.js"></script>
+  <script src="cursor.js"></script>
+</body>
+</html>
