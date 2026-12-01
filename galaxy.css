@@ -496,3 +496,77 @@ footer {
   .repo-name  { font-size: 12px; }
   .repo-icon  { width: 28px; height: 28px; font-size: 14px; }
 }
+
+/* ── HERO NAME — Syed Mohtaseem ─────────────── */
+.hero-name {
+  display: block;
+  font-size: clamp(52px, 8.5vw, 96px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1.0;
+  margin-top: 4px;
+
+  /* shimmer gradient text */
+  background: linear-gradient(
+    110deg,
+    #B6FF00  0%,
+    #7fff00  18%,
+    #ffffff  38%,
+    #B6FF00  52%,
+    #c8ff40  68%,
+    #ffffff  82%,
+    #B6FF00  100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: nameShimmer 4s linear infinite;
+  text-transform: uppercase;
+
+  /* glow layers */
+  filter: drop-shadow(0 0 18px rgba(182,255,0,0.55))
+          drop-shadow(0 0 42px rgba(182,255,0,0.25));
+
+  /* subtle scale-in on page load */
+  animation: nameShimmer 4s linear infinite,
+             nameEntry   0.9s cubic-bezier(0.22,1,0.36,1) both;
+}
+
+@keyframes nameShimmer {
+  0%   { background-position:   0% center; }
+  100% { background-position: 220% center; }
+}
+
+@keyframes nameEntry {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    filter: drop-shadow(0 0 0px rgba(182,255,0,0));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: drop-shadow(0 0 18px rgba(182,255,0,0.55))
+            drop-shadow(0 0 42px rgba(182,255,0,0.25));
+  }
+}
+
+/* keep "Hi, I'm" on its own visual line, slightly smaller */
+.hero-title {
+  line-height: 1.1 !important;
+}
+
+@media (max-width: 768px) {
+  .hero-name {
+    font-size: clamp(44px, 11vw, 68px);
+    letter-spacing: -1px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-name {
+    font-size: clamp(36px, 12vw, 54px);
+    letter-spacing: -0.5px;
+  }
+}
